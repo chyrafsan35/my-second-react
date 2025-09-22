@@ -3,3 +3,57 @@
   margin: 0 auto;
   padding: 2rem;
 }
+
+.boss {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.member{
+  border: 1px solid white;
+  padding: 10px;
+  border-radius: 5px;
+  align-items: center;
+  display: grid;
+  justify-content: center;
+}
+
+.areaKiddo{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.smallCountry{
+  background-color: salmon;
+  color: white;
+  padding: 10px;
+  border-radius: 3px;
+  border: none;
+  font-weight: bold;
+}
+
+.bigCountry{
+  background-color: cornflowerblue;
+}
+
+.generalBtn{
+  background-color: black;
+  border: 1px solid azure;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.visitedBtn{
+  background-color: tomato;
+}
+
+.visitedBtn:hover{
+  background-color: red;
+}
+
+.generalBtn:hover{
+  background-color: rgb(43, 43, 43);
+}
